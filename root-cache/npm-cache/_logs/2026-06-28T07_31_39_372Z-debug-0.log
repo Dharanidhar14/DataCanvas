@@ -1,0 +1,446 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Docs\MyProjects\DataCanvas\root-cache\.npmrc
+5 silly config load:file:C:\Users\rdhar\.npmrc
+6 silly config load:file:D:\Docs\MyProjects\DataCanvas\root-cache\etc\npmrc
+7 verbose title npm install @types/react@18.3.18 @types/react-dom@18.3.5
+8 verbose argv "install" "--prefix" "D:\\Docs\\MyProjects\\DataCanvas\\root-cache" "@types/react@18.3.18" "@types/react-dom@18.3.5"
+9 verbose logfile logs-max:10 dir:D:\Docs\MyProjects\DataCanvas\root-cache\npm-cache\_logs\2026-06-28T07_31_39_372Z-
+10 verbose logfile D:\Docs\MyProjects\DataCanvas\root-cache\npm-cache\_logs\2026-06-28T07_31_39_372Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @types/react@18.3.18
+15 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@types%2freact 963ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+18 silly fetch manifest @types/react-dom@18.3.5
+19 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 167ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:undefined disposed:false
+22 silly placeDep ROOT @types/react@18.3.18 OK for:  want: 18.3.18
+23 silly placeDep ROOT @types/react-dom@18.3.5 OK for:  want: 18.3.5
+24 silly fetch manifest @types/prop-types@*
+25 silly packumentCache full:https://registry.npmjs.org/@types%2fprop-types cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/@types%2fprop-types 412ms (cache miss)
+27 silly packumentCache full:https://registry.npmjs.org/@types%2fprop-types set size:undefined disposed:false
+28 silly placeDep ROOT @types/prop-types@15.7.15 OK for: @types/react@18.3.18 want: *
+29 silly reify moves {}
+30 silly audit bulk request {
+30 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+30 silly audit   '@babel/code-frame': [ '7.29.7' ],
+30 silly audit   '@babel/compat-data': [ '7.29.7' ],
+30 silly audit   '@babel/core': [ '7.29.7' ],
+30 silly audit   '@babel/generator': [ '7.29.7' ],
+30 silly audit   '@babel/helper-compilation-targets': [ '7.29.7' ],
+30 silly audit   '@babel/helper-globals': [ '7.29.7' ],
+30 silly audit   '@babel/helper-module-imports': [ '7.29.7' ],
+30 silly audit   '@babel/helper-module-transforms': [ '7.29.7' ],
+30 silly audit   '@babel/helper-plugin-utils': [ '7.29.7' ],
+30 silly audit   '@babel/helper-string-parser': [ '7.29.7' ],
+30 silly audit   '@babel/helper-validator-identifier': [ '7.29.7' ],
+30 silly audit   '@babel/helper-validator-option': [ '7.29.7' ],
+30 silly audit   '@babel/helpers': [ '7.29.7' ],
+30 silly audit   '@babel/parser': [ '7.29.7' ],
+30 silly audit   '@babel/plugin-transform-react-jsx-self': [ '7.29.7' ],
+30 silly audit   '@babel/plugin-transform-react-jsx-source': [ '7.29.7' ],
+30 silly audit   '@babel/runtime': [ '7.29.7' ],
+30 silly audit   '@babel/template': [ '7.29.7' ],
+30 silly audit   '@babel/traverse': [ '7.29.7' ],
+30 silly audit   '@babel/types': [ '7.29.7' ],
+30 silly audit   '@esbuild/aix-ppc64': [ '0.24.2' ],
+30 silly audit   '@esbuild/android-arm': [ '0.24.2' ],
+30 silly audit   '@esbuild/android-arm64': [ '0.24.2' ],
+30 silly audit   '@esbuild/android-x64': [ '0.24.2' ],
+30 silly audit   '@esbuild/darwin-arm64': [ '0.24.2' ],
+30 silly audit   '@esbuild/darwin-x64': [ '0.24.2' ],
+30 silly audit   '@esbuild/freebsd-arm64': [ '0.24.2' ],
+30 silly audit   '@esbuild/freebsd-x64': [ '0.24.2' ],
+30 silly audit   '@esbuild/linux-arm': [ '0.24.2' ],
+30 silly audit   '@esbuild/linux-arm64': [ '0.24.2' ],
+30 silly audit   '@esbuild/linux-ia32': [ '0.24.2' ],
+30 silly audit   '@esbuild/linux-loong64': [ '0.24.2' ],
+30 silly audit   '@esbuild/linux-mips64el': [ '0.24.2' ],
+30 silly audit   '@esbuild/linux-ppc64': [ '0.24.2' ],
+30 silly audit   '@esbuild/linux-riscv64': [ '0.24.2' ],
+30 silly audit   '@esbuild/linux-s390x': [ '0.24.2' ],
+30 silly audit   '@esbuild/linux-x64': [ '0.24.2' ],
+30 silly audit   '@esbuild/netbsd-arm64': [ '0.24.2' ],
+30 silly audit   '@esbuild/netbsd-x64': [ '0.24.2' ],
+30 silly audit   '@esbuild/openbsd-arm64': [ '0.24.2' ],
+30 silly audit   '@esbuild/openbsd-x64': [ '0.24.2' ],
+30 silly audit   '@esbuild/sunos-x64': [ '0.24.2' ],
+30 silly audit   '@esbuild/win32-arm64': [ '0.24.2' ],
+30 silly audit   '@esbuild/win32-ia32': [ '0.24.2' ],
+30 silly audit   '@esbuild/win32-x64': [ '0.24.2' ],
+30 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+30 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+30 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+30 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+30 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+30 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+30 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+30 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+30 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-android-arm64': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-darwin-arm64': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-darwin-x64': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-freebsd-x64': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-openbsd-x64': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.62.2' ],
+30 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.62.2' ],
+30 silly audit   '@types/babel__core': [ '7.20.5' ],
+30 silly audit   '@types/babel__generator': [ '7.27.0' ],
+30 silly audit   '@types/babel__template': [ '7.4.4' ],
+30 silly audit   '@types/babel__traverse': [ '7.28.0' ],
+30 silly audit   '@types/d3-array': [ '3.2.2' ],
+30 silly audit   '@types/d3-color': [ '3.1.3' ],
+30 silly audit   '@types/d3-ease': [ '3.0.2' ],
+30 silly audit   '@types/d3-interpolate': [ '3.0.4' ],
+30 silly audit   '@types/d3-path': [ '3.1.1' ],
+30 silly audit   '@types/d3-scale': [ '4.0.9' ],
+30 silly audit   '@types/d3-shape': [ '3.1.8' ],
+30 silly audit   '@types/d3-time': [ '3.0.4' ],
+30 silly audit   '@types/d3-timer': [ '3.0.2' ],
+30 silly audit   '@types/estree': [ '1.0.9' ],
+30 silly audit   '@vitejs/plugin-react': [ '4.3.4' ],
+30 silly audit   'any-promise': [ '1.3.0' ],
+30 silly audit   anymatch: [ '3.1.3' ],
+30 silly audit   arg: [ '5.0.2' ],
+30 silly audit   autoprefixer: [ '10.4.20' ],
+30 silly audit   'baseline-browser-mapping': [ '2.10.40' ],
+30 silly audit   'binary-extensions': [ '2.3.0' ],
+30 silly audit   braces: [ '3.0.3' ],
+30 silly audit   browserslist: [ '4.28.4' ],
+30 silly audit   'camelcase-css': [ '2.0.1' ],
+30 silly audit   'caniuse-lite': [ '1.0.30001799' ],
+30 silly audit   chokidar: [ '3.6.0' ],
+30 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+30 silly audit   clsx: [ '2.1.1' ],
+30 silly audit   commander: [ '4.1.1' ],
+30 silly audit   'convert-source-map': [ '2.0.0' ],
+30 silly audit   cssesc: [ '3.0.0' ],
+30 silly audit   csstype: [ '3.2.3' ],
+30 silly audit   'd3-array': [ '3.2.4' ],
+30 silly audit   'd3-color': [ '3.1.0' ],
+30 silly audit   'd3-ease': [ '3.0.1' ],
+30 silly audit   'd3-format': [ '3.1.2' ],
+30 silly audit   'd3-interpolate': [ '3.0.1' ],
+30 silly audit   'd3-path': [ '3.1.0' ],
+30 silly audit   'd3-scale': [ '4.0.2' ],
+30 silly audit   'd3-shape': [ '3.2.0' ],
+30 silly audit   'd3-time': [ '3.1.0' ],
+30 silly audit   'd3-time-format': [ '4.1.0' ],
+30 silly audit   'd3-timer': [ '3.0.1' ],
+30 silly audit   debug: [ '4.4.3' ],
+30 silly audit   'decimal.js-light': [ '2.5.1' ],
+30 silly audit   didyoumean: [ '1.2.2' ],
+30 silly audit   dlv: [ '1.1.3' ],
+30 silly audit   'dom-helpers': [ '5.2.1' ],
+30 silly audit   'electron-to-chromium': [ '1.5.380' ],
+30 silly audit   'es-errors': [ '1.3.0' ],
+30 silly audit   esbuild: [ '0.24.2' ],
+30 silly audit   escalade: [ '3.2.0' ],
+30 silly audit   eventemitter3: [ '4.0.7' ],
+30 silly audit   'fast-equals': [ '5.4.0' ],
+30 silly audit   'fast-glob': [ '3.3.3' ],
+30 silly audit   fastq: [ '1.20.1' ],
+30 silly audit   'fill-range': [ '7.1.1' ],
+30 silly audit   'fraction.js': [ '4.3.7' ],
+30 silly audit   fsevents: [ '2.3.3' ],
+30 silly audit   'function-bind': [ '1.1.2' ],
+30 silly audit   gensync: [ '1.0.0-beta.2' ],
+30 silly audit   hasown: [ '2.0.4' ],
+30 silly audit   internmap: [ '2.0.3' ],
+30 silly audit   'is-binary-path': [ '2.1.0' ],
+30 silly audit   'is-core-module': [ '2.16.2' ],
+30 silly audit   'is-extglob': [ '2.1.1' ],
+30 silly audit   'is-glob': [ '4.0.3' ],
+30 silly audit   'is-number': [ '7.0.0' ],
+30 silly audit   jiti: [ '1.21.7' ],
+30 silly audit   'js-tokens': [ '4.0.0' ],
+30 silly audit   jsesc: [ '3.1.0' ],
+30 silly audit   json5: [ '2.2.3' ],
+30 silly audit   lilconfig: [ '3.1.3' ],
+30 silly audit   'lines-and-columns': [ '1.2.4' ],
+30 silly audit   lodash: [ '4.18.1' ],
+30 silly audit   'loose-envify': [ '1.4.0' ],
+30 silly audit   'lru-cache': [ '5.1.1' ],
+30 silly audit   'lucide-react': [ '0.468.0' ],
+30 silly audit   merge2: [ '1.4.1' ],
+30 silly audit   micromatch: [ '4.0.8' ],
+30 silly audit   ms: [ '2.1.3' ],
+30 silly audit   mz: [ '2.7.0' ],
+30 silly audit   nanoid: [ '3.3.15' ],
+30 silly audit   'node-releases': [ '2.0.50' ],
+30 silly audit   'normalize-path': [ '3.0.0' ],
+30 silly audit   'normalize-range': [ '0.1.2' ],
+30 silly audit   'object-assign': [ '4.1.1' ],
+30 silly audit   'object-hash': [ '3.0.0' ],
+30 silly audit   'path-parse': [ '1.0.7' ],
+30 silly audit   picocolors: [ '1.1.1' ],
+30 silly audit   picomatch: [ '2.3.2', '4.0.4' ],
+30 silly audit   pify: [ '2.3.0' ],
+30 silly audit   pirates: [ '4.0.7' ],
+30 silly audit   postcss: [ '8.4.49' ],
+30 silly audit   'postcss-import': [ '15.1.0' ],
+30 silly audit   'postcss-js': [ '4.1.0' ],
+30 silly audit   'postcss-load-config': [ '4.0.2' ],
+30 silly audit   'postcss-nested': [ '6.2.0' ],
+30 silly audit   'postcss-selector-parser': [ '6.1.4' ],
+30 silly audit   'postcss-value-parser': [ '4.2.0' ],
+30 silly audit   'prop-types': [ '15.8.1' ],
+30 silly audit   'react-is': [ '16.13.1', '18.3.1' ],
+30 silly audit   'queue-microtask': [ '1.2.3' ],
+30 silly audit   react: [ '18.3.1' ],
+30 silly audit   'react-dom': [ '18.3.1' ],
+30 silly audit   'react-refresh': [ '0.14.2' ],
+30 silly audit   'react-smooth': [ '4.0.4' ],
+30 silly audit   'react-transition-group': [ '4.4.5' ],
+30 silly audit   'read-cache': [ '1.0.0' ],
+30 silly audit   readdirp: [ '3.6.0' ],
+30 silly audit   recharts: [ '2.15.0' ],
+30 silly audit   'recharts-scale': [ '0.4.5' ],
+30 silly audit   resolve: [ '1.22.12' ],
+30 silly audit   reusify: [ '1.1.0' ],
+30 silly audit   rollup: [ '4.62.2' ],
+30 silly audit   'run-parallel': [ '1.2.0' ],
+30 silly audit   scheduler: [ '0.23.2' ],
+30 silly audit   semver: [ '6.3.1' ],
+30 silly audit   'source-map-js': [ '1.2.1' ],
+30 silly audit   sucrase: [ '3.35.1' ],
+30 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+30 silly audit   tailwindcss: [ '3.4.17' ],
+30 silly audit   thenify: [ '3.3.1' ],
+30 silly audit   'thenify-all': [ '1.6.0' ],
+30 silly audit   'tiny-invariant': [ '1.3.3' ],
+30 silly audit   tinyglobby: [ '0.2.17' ],
+30 silly audit   fdir: [ '6.5.0' ],
+30 silly audit   'to-regex-range': [ '5.0.1' ],
+30 silly audit   'ts-interface-checker': [ '0.1.13' ],
+30 silly audit   typescript: [ '5.7.2' ],
+30 silly audit   'update-browserslist-db': [ '1.2.3' ],
+30 silly audit   'util-deprecate': [ '1.0.2' ],
+30 silly audit   'victory-vendor': [ '36.9.2' ],
+30 silly audit   vite: [ '6.0.7' ],
+30 silly audit   yallist: [ '3.1.1' ],
+30 silly audit   yaml: [ '2.9.0' ],
+30 silly audit   '@types/react': [ '18.3.18' ],
+30 silly audit   '@types/react-dom': [ '18.3.5' ],
+30 silly audit   '@types/prop-types': [ '15.7.15' ]
+30 silly audit }
+31 http cache @types/prop-types@https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz 0ms (cache hit)
+32 http cache @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.5.tgz 0ms (cache hit)
+33 http cache @types/react@https://registry.npmjs.org/@types/react/-/react-18.3.18.tgz 0ms (cache hit)
+34 silly tarball no local data for @types/prop-types@https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz. Extracting by manifest.
+35 silly tarball no local data for @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.5.tgz. Extracting by manifest.
+36 silly tarball no local data for @types/react@https://registry.npmjs.org/@types/react/-/react-18.3.18.tgz. Extracting by manifest.
+37 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 394ms
+38 silly audit report {
+38 silly audit report   esbuild: [
+38 silly audit report     {
+38 silly audit report       id: 1102341,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-67mh-4wv8-2f99',
+38 silly audit report       title: 'esbuild enables any website to send any requests to the development server and read the response',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '<=0.24.2',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     }
+38 silly audit report   ],
+38 silly audit report   postcss: [
+38 silly audit report     {
+38 silly audit report       id: 1117015,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+38 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '<8.5.10',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     }
+38 silly audit report   ],
+38 silly audit report   vite: [
+38 silly audit report     {
+38 silly audit report       id: 1102438,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-vg6x-rcgg-rjx6',
+38 silly audit report       title: 'Websites were able to send any requests to the development server and read the response in vite',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <=6.0.8',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1103518,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-x574-m823-4x7w',
+38 silly audit report       title: 'Vite bypasses server.fs.deny when using ?raw??',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <6.0.12',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1103885,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-356w-63v5-8wf4',
+38 silly audit report       title: 'Vite has an `server.fs.deny` bypass with an invalid `request-target`',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <6.0.15',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1104174,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-859w-5945-r5v3',
+38 silly audit report       title: "Vite's server.fs.deny bypassed with /. for files under project root",
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <=6.1.5',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1104203,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-xcj6-pq6g-qj4x',
+38 silly audit report       title: 'Vite allows server.fs.deny to be bypassed with .svg or relative paths',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <6.0.14',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1107324,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-g4jq-h2w9-997c',
+38 silly audit report       title: 'Vite middleware may serve files starting with the same name with the public directory',
+38 silly audit report       severity: 'low',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <=6.3.5',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1107328,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-jqfw-vq24-v9c3',
+38 silly audit report       title: "Vite's `server.fs` settings were not applied to HTML files",
+38 silly audit report       severity: 'low',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <=6.3.5',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1109135,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-93m4-6634-74q7',
+38 silly audit report       title: 'vite allows server.fs.deny bypass via backslash on Windows',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <=6.4.0',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1112512,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-4r4m-qw57-chr8',
+38 silly audit report       title: 'Vite has a `server.fs.deny` bypassed for `inline` and `raw` with `?import` query',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <6.0.13',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1120784,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-v6wh-96g9-6wx3',
+38 silly audit report       title: 'launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '<=6.4.2',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1120789,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-fx2h-pf6j-xcff',
+38 silly audit report       title: 'vite: `server.fs.deny` bypass on Windows alternate paths',
+38 silly audit report       severity: 'high',
+38 silly audit report       vulnerable_versions: '<=6.4.2',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1116229,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-4w7w-66w2-5vf9',
+38 silly audit report       title: 'Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling',
+38 silly audit report       severity: 'moderate',
+38 silly audit report       vulnerable_versions: '<=6.4.1',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     },
+38 silly audit report     {
+38 silly audit report       id: 1116234,
+38 silly audit report       url: 'https://github.com/advisories/GHSA-p9ff-h696-f583',
+38 silly audit report       title: 'Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket',
+38 silly audit report       severity: 'high',
+38 silly audit report       vulnerable_versions: '>=6.0.0 <=6.4.1',
+38 silly audit report       cwe: [Array],
+38 silly audit report       cvss: [Object]
+38 silly audit report     }
+38 silly audit report   ]
+38 silly audit report }
+39 silly packumentCache corgi:https://registry.npmjs.org/esbuild cache-miss
+40 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+41 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+42 http fetch GET 200 https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz 561ms (cache miss)
+43 http fetch GET 200 https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.5.tgz 780ms (cache miss)
+44 http fetch GET 200 https://registry.npmjs.org/esbuild 388ms (cache miss)
+45 silly packumentCache corgi:https://registry.npmjs.org/esbuild set size:undefined disposed:false
+46 http fetch GET 200 https://registry.npmjs.org/@types/react/-/react-18.3.18.tgz 893ms (cache miss)
+47 http fetch GET 200 https://registry.npmjs.org/postcss 700ms (cache miss)
+48 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:undefined disposed:false
+49 http fetch GET 200 https://registry.npmjs.org/vite 933ms (cache miss)
+50 silly packumentCache corgi:https://registry.npmjs.org/vite set size:undefined disposed:false
+51 silly packumentCache corgi:https://registry.npmjs.org/autoprefixer cache-miss
+52 silly packumentCache corgi:https://registry.npmjs.org/postcss-import cache-miss
+53 silly packumentCache corgi:https://registry.npmjs.org/postcss-js cache-miss
+54 silly packumentCache corgi:https://registry.npmjs.org/postcss-load-config cache-miss
+55 silly packumentCache corgi:https://registry.npmjs.org/postcss-nested cache-miss
+56 silly packumentCache corgi:https://registry.npmjs.org/tailwindcss cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/postcss-import 178ms (cache miss)
+58 silly packumentCache corgi:https://registry.npmjs.org/postcss-import set size:undefined disposed:false
+59 http fetch GET 200 https://registry.npmjs.org/postcss-js 212ms (cache miss)
+60 silly packumentCache corgi:https://registry.npmjs.org/postcss-js set size:undefined disposed:false
+61 http fetch GET 200 https://registry.npmjs.org/postcss-nested 255ms (cache miss)
+62 silly packumentCache corgi:https://registry.npmjs.org/postcss-nested set size:undefined disposed:false
+63 http fetch GET 200 https://registry.npmjs.org/postcss-load-config 273ms (cache miss)
+64 silly packumentCache corgi:https://registry.npmjs.org/postcss-load-config set size:undefined disposed:false
+65 http fetch GET 200 https://registry.npmjs.org/autoprefixer 346ms (cache miss)
+66 silly packumentCache corgi:https://registry.npmjs.org/autoprefixer set size:undefined disposed:false
+67 http fetch GET 200 https://registry.npmjs.org/tailwindcss 641ms (cache miss)
+68 silly packumentCache corgi:https://registry.npmjs.org/tailwindcss set size:undefined disposed:false
+69 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+70 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fplugin-react 351ms (cache miss)
+71 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react set size:undefined disposed:false
+72 silly ADD node_modules/@types/prop-types
+73 silly ADD node_modules/@types/react-dom
+74 silly ADD node_modules/@types/react
+75 warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+75 warn allow-scripts   esbuild@0.24.2 (install: (install scripts present))
+75 warn allow-scripts
+75 warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+76 verbose cwd D:\Docs\MyProjects\DataCanvas
+77 verbose os Windows_NT 10.0.26200
+78 verbose node v24.18.0
+79 verbose npm  v11.16.0
+80 verbose exit 0
+81 info ok
